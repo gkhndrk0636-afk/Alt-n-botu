@@ -3915,5 +3915,31 @@
     ],
     "result": "SL",
     "result_time": "2026-12-01T15:00:00+00:00"
+  },
+  {
+    "id": "20261201190329",
+    "time": "2026-12-01T18:45:00+00:00",
+    "direction": "SELL",
+    "score": 6,
+    "confidence": 65,
+    "strength": "ORTA",
+    "entry": 3633.3,
+    "sl": 3643.45,
+    "tp1": 3620.61,
+    "tp2": 3616.39,
+    "atr": 8.46,
+    "rsi": 40.69,
+    "ema20": 3639.73,
+    "ema50": 3652.8,
+    "ema200": 3646.5,
+    "reasons": [
+      "EMA20 düşüyor",
+      "RSI uygun (40.7)",
+      "Fiyat EMA20 altında",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
+    "result": "OPEN",
+    "result_time": null
   }
 ]
