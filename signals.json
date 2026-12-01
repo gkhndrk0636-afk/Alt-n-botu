@@ -3887,6 +3887,32 @@
       "Fiyat EMA20 üzerinde",
       "Mum boyutu normal"
     ],
+    "result": "SL",
+    "result_time": "2026-12-01T13:15:00+00:00"
+  },
+  {
+    "id": "20261201150852",
+    "time": "2026-12-01T14:45:00+00:00",
+    "direction": "BUY",
+    "score": 7,
+    "confidence": 75,
+    "strength": "İYİ",
+    "entry": 3677.6,
+    "sl": 3665.21,
+    "tp1": 3693.08,
+    "tp2": 3698.24,
+    "atr": 10.32,
+    "rsi": 40.77,
+    "ema20": 3676.33,
+    "ema50": 3672.12,
+    "ema200": 3649.05,
+    "reasons": [
+      "EMA trendi yukarı",
+      "EMA20 yükseliyor",
+      "Fiyat EMA20 üzerinde",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
     "result": "OPEN",
     "result_time": null
   }
