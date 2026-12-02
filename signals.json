@@ -3964,6 +3964,33 @@
       "Fiyat EMA20 altında",
       "Mum boyutu normal"
     ],
+    "result": "TP1",
+    "result_time": "2026-12-02T00:45:00+00:00"
+  },
+  {
+    "id": "20261202030610",
+    "time": "2026-12-02T02:45:00+00:00",
+    "direction": "SELL",
+    "score": 9,
+    "confidence": 92,
+    "strength": "ÇOK GÜÇLÜ",
+    "entry": 3601.7,
+    "sl": 3614.76,
+    "tp1": 3585.37,
+    "tp2": 3579.93,
+    "atr": 10.89,
+    "rsi": 32.27,
+    "ema20": 3615.01,
+    "ema50": 3629.89,
+    "ema200": 3640.48,
+    "reasons": [
+      "EMA trendi aşağı",
+      "EMA20 düşüyor",
+      "RSI uygun (32.3)",
+      "Fiyat EMA20 altında",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
     "result": "OPEN",
     "result_time": null
   }
