@@ -4044,8 +4044,8 @@
       "Fiyat EMA20 üzerinde",
       "Mum boyutu normal"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-02T23:15:00+00:00"
   },
   {
     "id": "20261202213125",
@@ -4070,8 +4070,8 @@
       "Fiyat EMA20 üzerinde",
       "Mum boyutu normal"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-02T23:15:00+00:00"
   },
   {
     "id": "20261202214912",
@@ -4096,7 +4096,7 @@
       "Fiyat EMA20 üzerinde",
       "Mum boyutu normal"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-02T23:15:00+00:00"
   }
 ]
