@@ -3993,5 +3993,32 @@
     ],
     "result": "SL",
     "result_time": "2026-12-02T04:00:00+00:00"
+  },
+  {
+    "id": "20261202150045",
+    "time": "2026-12-02T14:45:00+00:00",
+    "direction": "BUY",
+    "score": 9,
+    "confidence": 92,
+    "strength": "ÇOK GÜÇLÜ",
+    "entry": 3687.2,
+    "sl": 3674.47,
+    "tp1": 3703.11,
+    "tp2": 3708.41,
+    "atr": 10.61,
+    "rsi": 62.75,
+    "ema20": 3668.35,
+    "ema50": 3653.46,
+    "ema200": 3651.43,
+    "reasons": [
+      "EMA trendi yukarı",
+      "EMA20 yükseliyor",
+      "RSI uygun (62.7)",
+      "Fiyat EMA20 üzerinde",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
+    "result": "OPEN",
+    "result_time": null
   }
 ]
