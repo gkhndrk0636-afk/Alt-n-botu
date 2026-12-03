@@ -4255,8 +4255,8 @@
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-03T19:00:00+00:00"
   },
   {
     "id": "20261203185930",
@@ -4280,7 +4280,7 @@
       "Fiyat EMA20 üzerinde",
       "Mum boyutu normal"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-03T20:45:00+00:00"
   }
 ]
