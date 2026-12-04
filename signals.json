@@ -4331,6 +4331,33 @@
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
+    "result": "TP1",
+    "result_time": "2026-12-04T08:45:00+00:00"
+  },
+  {
+    "id": "20261204095346",
+    "time": "2026-12-04T09:30:00+00:00",
+    "direction": "SELL",
+    "score": 9,
+    "confidence": 92,
+    "strength": "ÇOK GÜÇLÜ",
+    "entry": 3663.9,
+    "sl": 3674.42,
+    "tp1": 3650.75,
+    "tp2": 3646.37,
+    "atr": 8.76,
+    "rsi": 42.88,
+    "ema20": 3674.81,
+    "ema50": 3703.11,
+    "ema200": 3707.19,
+    "reasons": [
+      "EMA trendi aşağı",
+      "EMA20 düşüyor",
+      "RSI uygun (42.9)",
+      "Fiyat EMA20 altında",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
     "result": "OPEN",
     "result_time": null
   }
