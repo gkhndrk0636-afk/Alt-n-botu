@@ -4282,5 +4282,30 @@
     ],
     "result": "SL",
     "result_time": "2026-12-03T20:45:00+00:00"
+  },
+  {
+    "id": "20261204011402",
+    "time": "2026-12-04T01:00:00+00:00",
+    "direction": "BUY",
+    "score": 6,
+    "confidence": 65,
+    "strength": "ORTA",
+    "entry": 3775.8,
+    "sl": 3766.19,
+    "tp1": 3787.81,
+    "tp2": 3791.81,
+    "atr": 8.01,
+    "rsi": 51.92,
+    "ema20": 3765.12,
+    "ema50": 3760.34,
+    "ema200": 3713.56,
+    "reasons": [
+      "EMA trendi yukarı",
+      "EMA20 yükseliyor",
+      "Fiyat EMA20 üzerinde",
+      "Mum boyutu normal"
+    ],
+    "result": "OPEN",
+    "result_time": null
   }
 ]
