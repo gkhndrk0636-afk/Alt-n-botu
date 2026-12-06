@@ -3757,8 +3757,8 @@
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "TP2",
+    "result_time": "2026-12-01T05:00:00+00:00"
   },
   {
     "id": "20261130041428",
@@ -3835,8 +3835,8 @@
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-01T08:00:00+00:00"
   },
   {
     "id": "20261130163226",
@@ -3861,8 +3861,8 @@
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-01T07:00:00+00:00"
   },
   {
     "id": "20261201125656",
