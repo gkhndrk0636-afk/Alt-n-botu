@@ -4694,5 +4694,31 @@
     ],
     "result": "OPEN",
     "result_time": null
+  },
+  {
+    "id": "20261207025714",
+    "time": "2026-12-07T02:45:00+00:00",
+    "direction": "SELL",
+    "score": 6,
+    "confidence": 65,
+    "strength": "ORTA",
+    "entry": 3793.4,
+    "sl": 3811.95,
+    "tp1": 3770.21,
+    "tp2": 3762.49,
+    "atr": 15.46,
+    "rsi": 37.18,
+    "ema20": 3802.94,
+    "ema50": 3785.31,
+    "ema200": 3737.88,
+    "reasons": [
+      "EMA20 düşüyor",
+      "RSI uygun (37.2)",
+      "Fiyat EMA20 altında",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
+    "result": "OPEN",
+    "result_time": null
   }
 ]
