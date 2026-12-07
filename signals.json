@@ -4897,8 +4897,8 @@
       "Fiyat EMA20 üzerinde",
       "Mum boyutu normal"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "TP2",
+    "result_time": "2026-12-07T23:00:00+00:00"
   },
   {
     "id": "20261207214108",
@@ -4922,8 +4922,8 @@
       "Fiyat EMA20 üzerinde",
       "Mum boyutu normal"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "TP2",
+    "result_time": "2026-12-07T23:00:00+00:00"
   },
   {
     "id": "20261207224538",
@@ -4946,6 +4946,32 @@
       "EMA20 yükseliyor",
       "Fiyat EMA20 üzerinde",
       "Mum boyutu normal"
+    ],
+    "result": "TP1",
+    "result_time": "2026-12-07T23:00:00+00:00"
+  },
+  {
+    "id": "20261207235417",
+    "time": "2026-12-07T23:30:00+00:00",
+    "direction": "BUY",
+    "score": 8,
+    "confidence": 85,
+    "strength": "GÜÇLÜ",
+    "entry": 3802.6,
+    "sl": 3794.02,
+    "tp1": 3813.33,
+    "tp2": 3816.9,
+    "atr": 7.15,
+    "rsi": 63.57,
+    "ema20": 3800.11,
+    "ema50": 3794.87,
+    "ema200": 3767.9,
+    "reasons": [
+      "EMA trendi yukarı",
+      "EMA20 yükseliyor",
+      "RSI uygun (63.6)",
+      "Fiyat EMA20 üzerinde",
+      "Volatilite uygun"
     ],
     "result": "OPEN",
     "result_time": null
