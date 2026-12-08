@@ -1,32 +1,5 @@
 [
   {
-    "id": "20261117185534",
-    "time": "2026-11-17T18:45:00+00:00",
-    "direction": "SELL",
-    "score": 9,
-    "confidence": 92,
-    "strength": "ÇOK GÜÇLÜ",
-    "entry": 3860.3,
-    "sl": 3869.8,
-    "tp1": 3848.43,
-    "tp2": 3844.47,
-    "atr": 7.91,
-    "rsi": 36.17,
-    "ema20": 3866.53,
-    "ema50": 3867.02,
-    "ema200": 3876.11,
-    "reasons": [
-      "EMA trendi aşağı",
-      "EMA20 düşüyor",
-      "RSI uygun (36.2)",
-      "Fiyat EMA20 altında",
-      "Mum boyutu normal",
-      "Volatilite uygun"
-    ],
-    "result": "TP2",
-    "result_time": "2026-11-17T20:00:00+00:00"
-  },
-  {
     "id": "20261117191301",
     "time": "2026-11-17T19:00:00+00:00",
     "direction": "SELL",
@@ -5206,6 +5179,32 @@
       "EMA20 düşüyor",
       "RSI uygun (42.1)",
       "Fiyat EMA20 altında",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
+    "result": "SL",
+    "result_time": "2026-12-08T15:00:00+00:00"
+  },
+  {
+    "id": "20261208160739",
+    "time": "2026-12-08T15:45:00+00:00",
+    "direction": "BUY",
+    "score": 6,
+    "confidence": 65,
+    "strength": "ORTA",
+    "entry": 3802.2,
+    "sl": 3787.92,
+    "tp1": 3820.05,
+    "tp2": 3826.0,
+    "atr": 11.9,
+    "rsi": 52.26,
+    "ema20": 3801.8,
+    "ema50": 3801.97,
+    "ema200": 3785.65,
+    "reasons": [
+      "EMA20 yükseliyor",
+      "RSI uygun (52.3)",
+      "Fiyat EMA20 üzerinde",
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
