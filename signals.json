@@ -5156,8 +5156,8 @@
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "TP1",
+    "result_time": "2026-12-08T12:30:00+00:00"
   },
   {
     "id": "20261208111513",
@@ -5180,6 +5180,32 @@
       "EMA20 yükseliyor",
       "RSI uygun (55.4)",
       "Fiyat EMA20 üzerinde",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
+    "result": "SL",
+    "result_time": "2026-12-08T12:15:00+00:00"
+  },
+  {
+    "id": "20261208135016",
+    "time": "2026-12-08T13:30:00+00:00",
+    "direction": "SELL",
+    "score": 6,
+    "confidence": 65,
+    "strength": "ORTA",
+    "entry": 3790.5,
+    "sl": 3799.86,
+    "tp1": 3778.8,
+    "tp2": 3774.9,
+    "atr": 7.8,
+    "rsi": 35.16,
+    "ema20": 3799.77,
+    "ema50": 3801.53,
+    "ema200": 3784.03,
+    "reasons": [
+      "EMA20 düşüyor",
+      "RSI uygun (35.2)",
+      "Fiyat EMA20 altında",
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
