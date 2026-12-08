@@ -4973,6 +4973,32 @@
       "Fiyat EMA20 üzerinde",
       "Volatilite uygun"
     ],
+    "result": "SL",
+    "result_time": "2026-12-08T00:30:00+00:00"
+  },
+  {
+    "id": "20261208010510",
+    "time": "2026-12-08T00:45:00+00:00",
+    "direction": "SELL",
+    "score": 6,
+    "confidence": 65,
+    "strength": "ORTA",
+    "entry": 3787.0,
+    "sl": 3796.69,
+    "tp1": 3774.89,
+    "tp2": 3770.86,
+    "atr": 8.07,
+    "rsi": 40.09,
+    "ema20": 3799.39,
+    "ema50": 3795.59,
+    "ema200": 3769.43,
+    "reasons": [
+      "EMA20 düşüyor",
+      "RSI uygun (40.1)",
+      "Fiyat EMA20 altında",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
     "result": "OPEN",
     "result_time": null
   }
