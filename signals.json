@@ -5025,8 +5025,8 @@
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-08T05:15:00+00:00"
   },
   {
     "id": "20261208033800",
@@ -5054,5 +5054,30 @@
     ],
     "result": "SL",
     "result_time": "2026-12-08T04:15:00+00:00"
+  },
+  {
+    "id": "20261208055839",
+    "time": "2026-12-08T05:45:00+00:00",
+    "direction": "BUY",
+    "score": 7,
+    "confidence": 75,
+    "strength": "İYİ",
+    "entry": 3801.8,
+    "sl": 3790.9,
+    "tp1": 3815.43,
+    "tp2": 3819.97,
+    "atr": 9.09,
+    "rsi": 53.3,
+    "ema20": 3803.5,
+    "ema50": 3799.9,
+    "ema200": 3776.03,
+    "reasons": [
+      "EMA trendi yukarı",
+      "RSI uygun (53.3)",
+      "Mum boyutu normal",
+      "Volatilite uygun"
+    ],
+    "result": "OPEN",
+    "result_time": null
   }
 ]
