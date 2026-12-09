@@ -5185,8 +5185,8 @@
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-09T05:45:00+00:00"
   },
   {
     "id": "20261209052936",
@@ -5211,7 +5211,7 @@
       "Mum boyutu normal",
       "Volatilite uygun"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-09T05:45:00+00:00"
   }
 ]
