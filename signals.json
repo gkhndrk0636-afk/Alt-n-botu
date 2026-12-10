@@ -5219,7 +5219,7 @@
       "Fiyat EMA20 altında",
       "Mum boyutu normal"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-10T11:00:00+00:00"
   }
 ]
