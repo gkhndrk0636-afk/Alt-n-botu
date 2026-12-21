@@ -5187,8 +5187,8 @@
       "RSI uygun (46.8)",
       "Mum boyutu normal"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-20T23:00:00+00:00"
   },
   {
     "id": "20261219102158",
@@ -5211,7 +5211,7 @@
       "RSI uygun (45.8)",
       "Mum boyutu normal"
     ],
-    "result": "OPEN",
-    "result_time": null
+    "result": "SL",
+    "result_time": "2026-12-20T23:00:00+00:00"
   }
 ]
